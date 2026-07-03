@@ -1,0 +1,6 @@
+{
+  "name": "Gestor de Leads e Agendamentos CRM",
+  "description": "Painel de controle CRM integrado ao Supabase para acompanhamento de leads qualificados, agendamentos e confirmação automática de consultas via WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
